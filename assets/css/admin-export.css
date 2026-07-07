@@ -1,0 +1,29 @@
+.mm-pde-toolbar {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-right: 8px;
+}
+
+.mm-pde-status {
+	font-size: 13px;
+	line-height: 1.4;
+	margin-left: 4px;
+}
+
+.mm-pde-status.is-success {
+	color: #00a32a;
+}
+
+.mm-pde-status.is-error {
+	color: #d63638;
+}
+
+.mm-pde-status.is-loading {
+	color: #646970;
+}
+
+.mm-pde-toolbar .button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}

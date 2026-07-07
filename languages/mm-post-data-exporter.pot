@@ -1,0 +1,208 @@
+# Copyright (C) 2026 HardaWebPro
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MM Post Data Exporter 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mm-post-data-exporter\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-07-05T03:04:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mm-post-data-exporter\n"
+
+#. Plugin Name of the plugin
+#: mm-post-data-exporter.php
+msgid "MM Post Data Exporter"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: mm-post-data-exporter.php
+msgid "https://hardawebpro.com/plugins/mm-post-data-exporter"
+msgstr ""
+
+#. Description of the plugin
+#: mm-post-data-exporter.php
+msgid "Export post title, permalink, and metadata directly to clipboard for faster internal link building."
+msgstr ""
+
+#. Author of the plugin
+#: mm-post-data-exporter.php
+msgid "HardaWebPro"
+msgstr ""
+
+#. Author URI of the plugin
+#: mm-post-data-exporter.php
+msgid "https://hardawebpro.com"
+msgstr ""
+
+#: includes/class-mm-pde-admin.php:46
+msgid "Copy All to Clipboard"
+msgstr ""
+
+#: includes/class-mm-pde-admin.php:49
+msgid "Copy Selected to Clipboard"
+msgstr ""
+
+#: includes/class-mm-pde-admin.php:93
+msgid "Copied to clipboard!"
+msgstr ""
+
+#: includes/class-mm-pde-admin.php:94
+#: includes/class-mm-pde-ajax.php:86
+msgid "No posts selected."
+msgstr ""
+
+#: includes/class-mm-pde-admin.php:95
+#: includes/class-mm-pde-ajax.php:52
+msgid "No posts found."
+msgstr ""
+
+#: includes/class-mm-pde-admin.php:96
+msgid "Export failed. Please try again."
+msgstr ""
+
+#: includes/class-mm-pde-admin.php:97
+msgid "Copying…"
+msgstr ""
+
+#: includes/class-mm-pde-ajax.php:33
+#: includes/class-mm-pde-ajax.php:76
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/class-mm-pde-ajax.php:106
+msgid "No accessible posts found."
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:74
+msgid "Export Options"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:81
+msgid "Output Format"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:89
+msgid "Columns to Export"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:97
+msgid "Delimiter"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:105
+msgid "Include Header Row"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:113
+msgid "Multi-value Separator"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:125
+#: includes/class-mm-pde-settings.php:126
+msgid "Post Data Exporter"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:194
+msgid "Title"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:195
+msgid "Permalink"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:196
+msgid "Post ID"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:197
+msgid "Category"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:198
+msgid "Tags"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:199
+msgid "Author"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:200
+msgid "Date"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:201
+msgid "Status"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:202
+msgid "Excerpt"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:203
+msgid "Post Type"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:211
+msgid "Configure output format, columns, and delimiter used when copying post data to the clipboard."
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:221
+msgid "Plain Text (delimited)"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:222
+msgid "CSV"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:223
+msgid "Markdown"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:224
+msgid "HTML"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:237
+msgid "CSV exports comma-separated values with quoted fields. Markdown and HTML export as tables. Plain Text uses the delimiter setting below."
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:267
+msgid "Pipe (|)"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:268
+msgid "Comma (,)"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:269
+msgid "Semicolon (;)"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:270
+msgid "Tab"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:271
+msgid "Custom"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:286
+msgid "Custom delimiter value:"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:291
+msgid "Applies only when Output Format is Plain Text."
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:303
+msgid "Include a header row with column names"
+msgstr ""
+
+#: includes/class-mm-pde-settings.php:317
+msgid "Separator used within a cell when a post has multiple categories or tags."
+msgstr ""
